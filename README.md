@@ -1,8 +1,19 @@
-# Zukunftslabor
+<p align="center">
+  <a href="https://die-zukunft.ch/zukunftslabor/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.png">
+      <img alt="Zukunftslabor: jede Notiz nachrechnen, mit Daten, Code und Diagrammen" src=".github/assets/banner-light.png" width="100%">
+    </picture>
+  </a>
+</p>
 
 **Die offene Forschungswerkstatt von [Die Zukunft](https://die-zukunft.ch).** Jede Notiz auf
 [die-zukunft.ch/zukunftslabor](https://die-zukunft.ch/zukunftslabor/) lässt sich hier nachrechnen:
 Datenquellen, Code, Diagramme. Texte und Daten stehen unter CC BY 4.0, Code unter MIT (siehe `LICENSE.md`).
+
+<p align="center">
+  <a href="https://die-zukunft.ch/zukunftslabor/notizen/roboterdichte-verdoppeln/"><img src=".github/assets/notiz.png" alt="Eine Notiz aus dem Zukunftslabor: Roboterdichte verdoppeln, was 600 statt 294 Roboter bedeuten würden" width="760"></a>
+</p>
 
 - **Zitieren:** Die Zukunft, Zukunftslabor (Jahr): «Titel der Notiz». URL der Notiz. CC BY 4.0.
 - **Frage vorschlagen:** [Neues Issue «Frage ans Labor»](https://github.com/zukunft-ch/zukunftslabor/issues/new?template=frage-ans-labor.yml)
